@@ -32,6 +32,16 @@ Backend en Node.js (en aprendizaje).
 Interfaz con HTML, CSS, JS y Bootstrap.
 Consultas SQL optimizadas.
 
+Habilidades Blandas:
+Comunicación clara y profesional
+Trabajo en equipo
+Organización y planificación
+Resolución de problemas
+Adaptación a nuevas tecnologías
+Pensamiento analítico
+Responsabilidad y disciplina
+Aprendizaje rápido
+
 Educación
 Ingeniería Informática  
 Universidad Agraria de La Habana — Graduado 2025
